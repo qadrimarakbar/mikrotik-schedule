@@ -1,0 +1,20 @@
+### Cek Interface Mikrotik via API (pakai token)
+GET http://localhost:3001/mikrotik/check
+Accept: application/json
+Authorization: Bearer {{$dotenv API_TOKEN}}
+
+
+### listen report connections
+GET http://localhost:3001/mikrotik/report/connections/285/<pppoe-bpk azizz>|<pppoe-ibu meli>|
+Accept: application/json
+Authorization: Bearer {{$dotenv API_TOKEN}}
+
+
+### send to admin
+POST http://localhost:3001/mikrotik/send/log/mikrotik
+Content-Type: application/json
+Authorization: Bearer {{$dotenv API_TOKEN}}
+
+{
+    "message": "hallow"
+}
